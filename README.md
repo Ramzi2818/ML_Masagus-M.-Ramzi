@@ -3,8 +3,11 @@ Project ini disubmit untuk memenuhi assignment GDGoC 2026/27, Machine Learning
 Nama: Masagus Muhammad Ramzi
 Divisi: Machine Learning (GDGOC Edition 2026/2027)
 Dataset: Hotel Booking Demand (https://www.kaggle.com/datasets/jessemostipak/hotel-booking-demand)
-Dua berkas yang digunakan:  hotel_bookings.csv: dataset mentah asli Kaggle.
-                            hotel_bookings_clean.csv: dataset hasil setelah cleaning.
+
+Dua berkas yang digunakan:  
+1. hotel_bookings.csv: dataset mentah asli Kaggle.
+2.
+3. hotel_bookings_clean.csv: dataset hasil setelah cleaning.
                             
 ## Case Study “From Data to Insight: Exploratory Data Analysis for Hotel Booking Demand Decision Making”
 Proyek analisis data (Exploratory Data Analysis) dan pemodelan klasifikasi berbasis dataset Hotel Booking Demand untuk mengidentifikasi pola pembatalan reservasi, musiman tarif harian rata-rata (ADR), serta faktor pendorong risiko pembatalan pada City Hotel dan Resort Hotel.
